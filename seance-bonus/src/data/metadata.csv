@@ -1,0 +1,7 @@
+0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28
+# METADATA:,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+"# 000BV: Paris 5ème - Tour Zamansky, Jussieu",,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# Source: www.infoclimat.fr,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+# Licence Ouverte/Open License: http://wiki.data.gouv.fr/images/9/9d/Licence_Ouverte.pdf,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+station_id,dh_utc,temperature,pression,pression_variation_3h,humidite,point_de_rosee,visibilite,vent_moyen,vent_rafales,vent_rafales_10min,vent_direction,temperature_min,temperature_max,pluie_1h,pluie_3h,pluie_6h,pluie_12h,pluie_24h,pluie_cumul_0h,pluie_intensite,pluie_intensite_max_1h,uv,uv_index,ensoleillement,temperature_sol,temps_omm,complements,source
+000BV,2026-10-01 00:10:00,17.8,1015.5,,92,16.7,,4.8,,14.5,241,17.8,18.9,,,,,,0,0,0,0,0,,,,0@@0@@5630.2@@@22.5@20.4@20.4@21.1@1:49am@12:35am@16.7@18.3@33.84@69@69@71@1:45am@12:00am@2400@1340@+0200,wlkIPxml
